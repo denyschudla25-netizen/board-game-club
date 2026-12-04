@@ -73,21 +73,21 @@ How it follows the use case:
 
 ```mermaid
 stateDiagram-v2
-    [*] --> Pending: create
-    Pending --> Confirmed: confirm (Administrator)
-    Pending --> Cancelled: cancel (Owner)
-    Confirmed --> Cancelled: cancel (Owner)
-    Confirmed --> Active: issue (Administrator)
-    Active --> Completed: complete (Administrator)
+    direction LR
+
+    [*] --> Pending : create
+    Pending --> Confirmed : confirm [Administrator]
+    Pending --> Cancelled : cancel [Owner]
+    Confirmed --> Cancelled : cancel [Owner]
+    Confirmed --> Active : issue [Administrator]
+    Active --> Completed : complete [Administrator]
+
     Completed --> [*]
     Cancelled --> [*]
 ```
 
 The states are the values of the BookingStatus enumeration
 in the [class diagram](../2-structure/README.md).
-
-The conditions in parentheses are guards that must be
-satisfied before a transition is allowed.
 
 ### State descriptions
 

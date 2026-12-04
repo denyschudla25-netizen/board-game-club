@@ -28,3 +28,14 @@
 - Purpose: Assistance with C4 architecture modeling and ADR.
 - Accepted: Proposed container structure and transaction strategy.
 - Rejected: None recorded.
+
+## Lab 5 — Build and check
+
+- Tool: ChatGPT.
+- Purpose: Assistance with Python implementation,
+  SQLite database, automated tests and model comparison.
+- Accepted: Booking implementation, transition rules
+  and test scenarios.
+- Rejected: None recorded.
+- Verification: API tested locally. All 10 automated
+  tests passed successfully.

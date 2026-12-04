@@ -1,3 +1,3 @@
-# tests
+# Tests
 
-Your automated tests go here in Lab 5. Until then this file keeps the folder in the repository.
+Run `python -m unittest discover -s tests -v` from the repository root. Each test uses a temporary SQLite database.

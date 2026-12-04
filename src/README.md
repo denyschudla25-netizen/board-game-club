@@ -1,3 +1,3 @@
-# src
+# Source code
 
-Your code goes here in Lab 5. Until then this file keeps the folder in the repository.
+Run `python -m src.api` from the repository root after installing requirements. See [Lab 5](../docs/5-build/README.md).
