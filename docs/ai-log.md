@@ -21,3 +21,10 @@
 - Purpose: Assistance with sequence and state machine modeling.
 - Accepted: Proposed state transitions, alternative scenarios and test cases.
 - Rejected: None recorded.
+
+## Lab 4 — Architecture
+
+- Tool: ChatGPT.
+- Purpose: Assistance with C4 architecture modeling and ADR.
+- Accepted: Proposed container structure and transaction strategy.
+- Rejected: None recorded.
