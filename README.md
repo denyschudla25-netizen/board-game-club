@@ -33,3 +33,8 @@ How AI was used: [docs/ai-log.md](docs/ai-log.md).
 |---|---|
 | BR-1 | A board game cannot have overlapping bookings with Pending, Confirmed or Active status. |
 | BR-2 | Only an administrator can confirm a Pending booking. |
+| BR-3 | A booking can be cancelled only by its owner and only in Pending or Confirmed status. |
+| BR-4 | Only an administrator can issue a board game for a Confirmed booking. |
+| BR-5 | Only an administrator can complete an Active booking. |
+| BR-6 | Completed and Cancelled bookings cannot change their status. |
+| BR-7 | A booking must have a valid future time slot, and its end time must be later than its start time. |

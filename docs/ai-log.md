@@ -14,3 +14,10 @@
 - Purpose: Assistance with class diagram, ERD and database mapping.
 - Accepted: Proposed entities, relationships and database constraints.
 - Rejected: None recorded.
+
+## Lab 3 — Behavior
+
+- Tool: ChatGPT.
+- Purpose: Assistance with sequence and state machine modeling.
+- Accepted: Proposed state transitions, alternative scenarios and test cases.
+- Rejected: None recorded.
