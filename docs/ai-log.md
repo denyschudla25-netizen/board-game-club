@@ -7,3 +7,10 @@
 - Accepted: Suggestions for actors, use cases and business rules.
 - Rejected: None.
 - Verification: Visual inspection of the generated PlantUML diagram.
+
+## Lab 2 — Structure and data
+
+- Tool: ChatGPT.
+- Purpose: Assistance with class diagram, ERD and database mapping.
+- Accepted: Proposed entities, relationships and database constraints.
+- Rejected: None recorded.
